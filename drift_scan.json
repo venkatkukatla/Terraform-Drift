@@ -1,0 +1,226 @@
+{
+	"summary": {
+		"total_resources": 32,
+		"total_unmanaged": 26,
+		"total_missing": 0,
+		"total_managed": 6,
+		"total_iac_source_count": 1
+	},
+	"managed": [
+		{
+			"id": "vpc-0fe33c54814450207",
+			"type": "aws_vpc",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "example1"
+			}
+		},
+		{
+			"id": "vpc-0dfdc8871a4bb9b37",
+			"type": "aws_vpc",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "example"
+			}
+		},
+		{
+			"id": "vpc-0af49a4ee947cb27c",
+			"type": "aws_vpc",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "example2"
+			}
+		},
+		{
+			"id": "terraform-state-locks",
+			"type": "aws_dynamodb_table",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "terraform_locks"
+			}
+		},
+		{
+			"id": "my-terraform-backendjguughguf",
+			"type": "aws_s3_bucket",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "terraform_state"
+			}
+		},
+		{
+			"id": "my-terraform-backendjguughgufhi",
+			"type": "aws_s3_bucket",
+			"source": {
+				"source": "tfstate+s3://my-terraform-backendjguughguf/global/terraform.tfstate",
+				"namespace": "",
+				"internal_name": "s3new"
+			}
+		}
+	],
+	"unmanaged": [
+		{
+			"id": "arn:aws:cloudformation:us-east-1:656154105285:stack/StackSet-AWS-QuickSetup-SSM-LA-thrqe-5dcbbe04-8540-4a1a-b135-1a1780d766f5/db1e7ef0-60a3-11f0-a92e-0affd856518f",
+			"type": "aws_cloudformation_stack"
+		},
+		{
+			"id": "AKIAZRROVCXC4FWO2NHY",
+			"type": "aws_iam_access_key",
+			"human_readable_attributes": {
+				"User": "venkat"
+			}
+		},
+		{
+			"id": "AKIAZRROVCXCUSVSTRXD",
+			"type": "aws_iam_access_key",
+			"human_readable_attributes": {
+				"User": "venkat"
+			}
+		},
+		{
+			"id": "AWSServiceRoleForAmazonEKS-arn:aws:iam::aws:policy/aws-service-role/AmazonEKSServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForAmazonEKSNodegroup-arn:aws:iam::aws:policy/aws-service-role/AWSServiceRoleForAmazonEKSNodegroup",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForAmazonSSM-arn:aws:iam::aws:policy/aws-service-role/AmazonSSMServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForAutoScaling-arn:aws:iam::aws:policy/aws-service-role/AutoScalingServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForBackup-arn:aws:iam::aws:policy/aws-service-role/AWSBackupServiceLinkedRolePolicyForBackup",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForElasticLoadBalancing-arn:aws:iam::aws:policy/aws-service-role/AWSElasticLoadBalancingServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForRDS-arn:aws:iam::aws:policy/aws-service-role/AmazonRDSServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForResourceExplorer-arn:aws:iam::aws:policy/aws-service-role/AWSResourceExplorerServiceRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "AWSServiceRoleForSSMQuickSetup-arn:aws:iam::aws:policy/aws-service-role/SSMQuickSetupRolePolicy",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "venkat-arn:aws:iam::aws:policy/AdministratorAccess",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "venkat-arn:aws:iam::aws:policy/IAMUserChangePassword",
+			"type": "aws_iam_policy_attachment"
+		},
+		{
+			"id": "venkat",
+			"type": "aws_iam_user"
+		},
+		{
+			"id": "ec2key",
+			"type": "aws_key_pair"
+		},
+		{
+			"id": "jenkins",
+			"type": "aws_key_pair"
+		},
+		{
+			"id": "nacl-1004116475",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "false",
+				"Network": "acl-0ca5ad9fbacf1b47b",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "nacl-1329483579",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "false",
+				"Network": "acl-0c81d1cc4bd4463f5",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "nacl-1739717935",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "true",
+				"Network": "acl-0c7f8960c403048ac",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "nacl-3084170143",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "true",
+				"Network": "acl-0ca5ad9fbacf1b47b",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "nacl-3788564764",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "true",
+				"Network": "acl-0c81d1cc4bd4463f5",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "nacl-4033367865",
+			"type": "aws_network_acl_rule",
+			"human_readable_attributes": {
+				"CIDR": "0.0.0.0/0",
+				"Egress": "false",
+				"Network": "acl-0c7f8960c403048ac",
+				"Protocol": "All",
+				"Rule number": "100"
+			}
+		},
+		{
+			"id": "Z10417702MLA7WN0PB2V2",
+			"type": "aws_route53_zone"
+		},
+		{
+			"id": "my-terraform-backendjguughguf",
+			"type": "aws_s3_bucket_public_access_block"
+		},
+		{
+			"id": "my-terraform-backendjguughgufhi",
+			"type": "aws_s3_bucket_public_access_block"
+		}
+	],
+	"missing": null,
+	"coverage": 18,
+	"alerts": null,
+	"provider_name": "aws+tf",
+	"provider_version": "6.13.0",
+	"scan_duration": 16,
+	"date": "2025-09-14T07:03:54.268664034Z"
+}
